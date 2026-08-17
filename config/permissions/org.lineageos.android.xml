@@ -17,4 +17,9 @@
 <!-- This feature shows that this is LineageOS -->
 <permissions>
     <feature name="org.lineageos.android" />
+
+    <privapp-permissions package="com.android.launcher3">
+        <permission name="android.permission.FORCE_STOP_PACKAGES"/>
+        <permission name="android.permission.INTERACT_ACROSS_USERS"/>
+    </privapp-permissions>
 </permissions>
